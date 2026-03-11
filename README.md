@@ -1,107 +1,79 @@
-Customer Churn Analysis Dashboard – Power BI
-Project Overview
+📊 Customer Churn Analysis Dashboard (Power BI)
+📌 Project Overview
 
-Customer churn is one of the most critical challenges faced by subscription-based businesses. Understanding why customers leave a service helps organizations improve customer retention strategies, reduce revenue loss, and enhance customer satisfaction.
+Customer churn is a major challenge for subscription-based businesses. Losing customers not only impacts revenue but also increases the cost of acquiring new customers. Understanding the reasons behind customer churn helps organizations develop strategies to retain customers and improve service quality.
 
-This project focuses on analyzing customer churn data using Microsoft Power BI. The dashboard provides an interactive platform for exploring customer behavior, identifying patterns associated with churn, and gaining insights that support data-driven decision-making.
+This project focuses on analyzing customer churn data using Microsoft Power BI to identify patterns and trends associated with customer attrition. The interactive dashboard provides insights into customer demographics, service usage, billing patterns, and contract types to better understand what drives customers to leave.
 
-The analysis includes demographic factors, service usage patterns, contract types, and billing details to identify key drivers behind customer churn.
+The goal of this project is to transform raw customer data into actionable insights through effective data modeling and visualization.
 
-By leveraging Power BI’s data modeling and visualization capabilities, this project transforms raw data into meaningful insights that help businesses proactively address customer retention.
+🎯 Project Objectives
 
-Business Problem
+The key objectives of this project include:
 
-Customer churn leads to significant revenue loss and increased acquisition costs. Businesses need to understand:
+Analyze customer data to understand churn behavior
 
-Which customers are most likely to churn
+Identify factors contributing to customer churn
 
-What factors influence customer attrition
+Segment customers based on demographics and service usage
 
-How service usage and billing patterns affect churn behavior
+Evaluate how billing and contract types influence churn
 
-Without proper analysis, companies struggle to implement effective retention strategies.
+Build an interactive Power BI dashboard for business insights
 
-This project aims to answer these questions through data visualization and analysis.
+Support data-driven decision making for customer retention strategies
 
-Project Objectives
+🛠 Tools & Technologies
 
-The primary objectives of this project are:
+This project was built using the following tools and technologies:
 
-Analyze historical customer data to identify churn trends
+Microsoft Power BI – Data visualization and dashboard creation
 
-Understand customer demographics and their influence on churn
+Power Query – Data cleaning and transformation
 
-Evaluate service usage patterns among churned customers
+DAX (Data Analysis Expressions) – Creating calculated measures and KPIs
 
-Identify high-risk customer segments
+Excel / CSV Dataset – Source data for analysis
 
-Create an interactive dashboard for business stakeholders
+📂 Dataset Description
 
-Provide insights that can help improve customer retention strategies
+The dataset contains customer information from a telecom service provider and includes several attributes related to customer demographics, services, and billing information.
 
-Tools and Technologies
-
-The following tools were used in this project:
-
-Microsoft Power BI
-
-Data modeling
-
-Interactive dashboard development
-
-Data visualization
-
-DAX (Data Analysis Expressions)
-
-Calculated measures
-
-KPIs and metrics
-
-Data Transformation
-
-Data cleaning
-
-Data type correction
-
-Handling missing values
-
-Dataset Description
-
-The dataset contains customer information from a telecom company and includes various attributes related to customer demographics, services, and billing.
-
-Key Attributes
+Key Fields in the Dataset
 Column	Description
 CustomerID	Unique identifier for each customer
-Gender	Customer gender
+Gender	Gender of the customer
 SeniorCitizen	Indicates whether the customer is a senior citizen
 Tenure	Number of months the customer has stayed with the company
-PhoneService	Whether the customer has phone service
+PhoneService	Indicates if the customer has phone service
 InternetService	Type of internet service used
-Contract	Customer contract type
-PaymentMethod	Payment method used
+Contract	Type of contract (Monthly, One-Year, Two-Year)
+PaymentMethod	Customer payment method
 MonthlyCharges	Monthly subscription charges
-TotalCharges	Total amount charged to the customer
-Churn	Indicates whether the customer left the service
-Data Processing and Transformation
+TotalCharges	Total charges paid by the customer
+Churn	Indicates whether the customer has left the service
+🔄 Data Preparation
 
-Before creating visualizations, several preprocessing steps were performed:
+Before building the dashboard, the dataset was processed and transformed using Power BI tools. The following steps were performed:
 
-Imported dataset into Power BI
+Imported the dataset into Power BI Desktop
 
-Cleaned missing or inconsistent values
+Cleaned and formatted data using Power Query
 
-Converted data types for numerical analysis
+Handled missing or inconsistent values
 
-Created calculated columns and measures using DAX
+Converted columns into appropriate data types
 
-Built relationships between tables where required
+Created calculated measures using DAX
 
-These steps ensured accurate and efficient data analysis.
+Built relationships and optimized the data model
 
-Dashboard Features
-1. Churn Overview
+These steps ensured accurate and efficient analysis.
 
-Provides a high-level summary of churn metrics including:
+📊 Dashboard Features
+1️⃣ Churn Overview
+
+This section provides a high-level summary of customer churn including:
 
 Total number of customers
 
@@ -111,161 +83,109 @@ Active customers
 
 Overall churn rate
 
-These KPIs help stakeholders quickly understand the scale of churn.
+These metrics provide a quick overview of business performance.
 
-2. Customer Demographics Analysis
+2️⃣ Customer Demographics Analysis
 
-This section analyzes churn behavior based on demographic attributes such as:
+This section analyzes churn based on customer demographics such as:
 
-Gender
+Gender distribution
 
 Senior citizen status
 
 Customer tenure
 
-This helps identify customer groups that are more likely to churn.
+This helps identify which demographic groups are more likely to churn.
 
-3. Contract Type Analysis
+3️⃣ Contract Type Analysis
 
-Customers with different contract types show different churn behaviors.
+Contract types significantly influence customer retention. The dashboard compares churn rates across:
 
-The dashboard compares churn across:
+Month-to-Month contracts
 
-Month-to-month contracts
+One-Year contracts
 
-One-year contracts
+Two-Year contracts
 
-Two-year contracts
+This helps identify which contract types are associated with higher churn rates.
 
-This analysis reveals how contract commitments affect retention.
+4️⃣ Service Usage Analysis
 
-4. Service Usage Analysis
+This analysis explores how different services affect customer churn. It includes insights into:
 
-This section explores how various services impact churn, including:
-
-Internet service type
+Internet service types
 
 Phone services
 
-Additional features such as online security or streaming services
+Additional services such as online security, streaming, and technical support
 
-It helps determine whether certain service combinations influence churn rates.
+Understanding service usage patterns helps identify customer dissatisfaction.
 
-5. Billing and Revenue Insights
+5️⃣ Billing and Revenue Insights
 
-Financial attributes play a crucial role in customer decisions.
-
-The dashboard analyzes:
+This section focuses on financial factors affecting churn, including:
 
 Monthly charges
 
 Total charges
 
-Revenue impact due to churn
+Revenue impact of churn
 
-This provides insights into potential revenue loss.
+These insights highlight how pricing structures influence customer behavior.
 
-6. Interactive Filters and Slicers
+📈 Key Insights
 
-The dashboard includes interactive elements allowing users to filter data based on:
+From the analysis, several patterns were observed:
 
-Contract type
+Customers with month-to-month contracts have the highest churn rates
 
-Internet service
+Customers with shorter tenure are more likely to churn
 
-Customer demographics
+Higher monthly charges are associated with increased churn probability
 
-Payment method
+Customers using fiber optic internet services tend to churn more frequently
 
-These filters allow users to explore the data dynamically.
+These insights can help businesses develop targeted customer retention strategies.
 
-Key Insights from the Analysis
+⚙️ Project Workflow
 
-The analysis revealed several important patterns:
+The project followed a structured workflow:
 
-Customers with month-to-month contracts have the highest churn rate.
+Data Collection – Acquired the customer churn dataset
 
-Customers with shorter tenure are more likely to churn.
+Data Cleaning – Processed the dataset and handled missing values
 
-Higher monthly charges are often associated with higher churn probability.
+Data Modeling – Built relationships and calculated metrics
 
-Customers using fiber optic internet services tend to churn more frequently compared to other service types.
+Dashboard Development – Designed interactive visualizations
 
-These insights can guide targeted retention strategies.
+Insight Generation – Identified trends and business insights
 
-Project Workflow
+🚀 How to Use This Project
 
-The project was completed in the following stages:
+To explore the dashboard:
 
-Data Collection
+Download the .pbix file from this repository
 
-Obtained customer churn dataset
+Open it using Microsoft Power BI Desktop
 
-Data Cleaning
+Use the interactive filters and slicers to explore the data
 
-Removed inconsistencies
+Analyze customer churn trends and insights
 
-Handled missing values
+🔮 Future Improvements
 
-Data Modeling
+Potential enhancements for this project include:
 
-Built relationships
-
-Created calculated fields
-
-Data Visualization
-
-Designed dashboards
-
-Added interactive components
-
-Insight Generation
-
-Identified churn patterns
-
-Interpreted results
-
-How to Run the Project
-
-To explore this project:
-
-Download the .pbix file from the repository.
-
-Install Microsoft Power BI Desktop.
-
-Open the .pbix file.
-
-Interact with the dashboard using slicers and filters.
-
-Future Improvements
-
-Possible enhancements for this project include:
-
-Implementing machine learning models for churn prediction
-
-Integrating Python or R scripts for advanced analytics
+Implementing machine learning models to predict churn
 
 Adding customer segmentation analysis
 
-Building predictive dashboards
+Integrating real-time data sources
 
-Connecting the dashboard to live databases
+Enhancing the dashboard with advanced KPIs and forecasting
 
-Project Structure
-Customer-Churn-Analysis
-│
-├── Customer Churn Dashboard.pbix
-├── Dataset
-│   └── churn_dataset.csv
-├── Screenshots
-│   └── dashboard_preview.png
-└── README.md
-Conclusion
+👨‍💻 Author
+NAMPELLI GANGOTHRI
 
-This project demonstrates how Power BI can be used to analyze customer churn and uncover valuable business insights. By transforming raw customer data into interactive visualizations, organizations can better understand customer behavior and take proactive steps to improve retention.
-
-Author
-
-Nampelli Gangothri
-
-Aspiring Data Analyst | Power BI Developer
+Data Analyst | Power BI Enthusiast
